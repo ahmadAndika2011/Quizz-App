@@ -1,0 +1,27 @@
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50rem;
+    /*? --- */
+    padding: .4rem;
+}
+
+.header h1{
+    font-family: "Roboto", sans-serif;
+    color: #FFFFFF;
+}
+
+.header .right{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: .6rem;
+    /*? --- */
+    padding: .4rem;
+}
+
+.header .right .text-score{
+    font-family: "Roboto", sans-serif;
+    color: #898989;
+}
